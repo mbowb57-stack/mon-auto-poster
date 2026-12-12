@@ -1,6 +1,6 @@
 # Outils vidéo (environnement cloud)
 
-L'environnement cloud est temporaire : ces outils se réinstallent à chaque nouvelle session.
+L'environnement cloud est temporaire : au début d'une nouvelle session, lancer `bash scripts/setup-video-tools.sh` (environ 10 min la première fois).
 
 | Outil | Rôle | Installation |
 |---|---|---|
