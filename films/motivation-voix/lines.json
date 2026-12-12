@@ -1,0 +1,48 @@
+[
+ {
+  "id": "l1",
+  "text": "Tout le monde veut le résultat.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.9
+ },
+ {
+  "id": "l2",
+  "text": "Personne ne veut se lever à cinq heures du matin.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.9,
+  "asr": "Personne ne veut se lever à 5h du matin."
+ },
+ {
+  "id": "l3",
+  "text": "Jour un. Tu tombes.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.85,
+  "asr": "Jour 1, tu tombes."
+ },
+ {
+  "id": "l4",
+  "text": "Jour deux. Tu te relèves.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.85,
+  "asr": "Jour 2, tu te relèves."
+ },
+ {
+  "id": "l5",
+  "text": "Jour cent. Plus personne ne t'arrête.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.9,
+  "asr": "Jours sans, plus personne ne t'arrête."
+ },
+ {
+  "id": "l6",
+  "text": "Et demain, tu recommences.",
+  "voice": "ff_siwis",
+  "lang": "fr-fr",
+  "speed": 0.82
+ }
+]

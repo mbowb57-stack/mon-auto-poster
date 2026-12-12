@@ -1,0 +1,11 @@
+« Recommence » — Silhouette Rhythm
+
+Picture, score and foley made in code (WebGL sky, Canvas 2D figure, numpy audio). No video model, no stock footage.
+
+Voice: Kokoro-82M (kokoro-onnx), voice ff_siwis, Apache 2.0 — https://github.com/thewh1teagle/kokoro-onnx
+Speech check: faster-whisper (MIT) — https://github.com/SYSTRAN/faster-whisper
+Fonts: Anton, by Vernon Adams; Barlow Condensed, by Jeremy Tribby — SIL Open Font License 1.1 — https://github.com/google/fonts
+Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Samples (CC0): FreePats project (freepats.zenvoid.org), Karoryfer Samples / sfzinstruments, VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Sky shader (sky.js): from the Lemo-Opuscar "Silhouette Rhythm" demo by Lemomo (LemoLab), MIT — https://github.com/lemomo-ai/lemo-opuscar
+Rendering and mixing tools: Lemo-Opuscar core (MIT).

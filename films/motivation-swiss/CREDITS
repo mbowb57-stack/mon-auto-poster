@@ -1,0 +1,11 @@
+« Recommence » — Swiss Motion Graphics
+
+Picture, score and foley made in code (Canvas 2D, numpy). No video model, no stock footage.
+
+Voice: Kokoro-82M (kokoro-onnx), voice ff_siwis, Apache 2.0 — https://github.com/thewh1teagle/kokoro-onnx
+Speech check: faster-whisper (MIT) — https://github.com/SYSTRAN/faster-whisper
+Font: Archivo, by Omnibus-Type, SIL Open Font License 1.1 — https://github.com/google/fonts/tree/main/ofl/archivo
+Drums: "MuldjordKit" by Lars Muldjord (drumgizmo.org), FreePats version, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+Easing curves (ease.js): from a Lemo-Opuscar demo by Lemomo (LemoLab), MIT — https://github.com/lemomo-ai/lemo-opuscar
+Rendering and mixing tools: Lemo-Opuscar core (MIT).

@@ -1,0 +1,24 @@
+1
+00:00:00,500 --> 00:00:02,641
+Tout le monde veut le résultat.
+
+2
+00:00:03,000 --> 00:00:06,358
+Personne ne veut se lever à 5 h du matin.
+
+3
+00:00:08,000 --> 00:00:09,945
+Jour 1. Tu tombes.
+
+4
+00:00:11,000 --> 00:00:13,210
+Jour 2. Tu te relèves.
+
+5
+00:00:14,500 --> 00:00:17,172
+Jour 100. Plus personne ne t’arrête.
+
+6
+00:00:20,000 --> 00:00:22,332
+Et demain, tu recommences.
+
