@@ -6,3 +6,4 @@ node_modules/
 .claude/skills/short-editing/assets/icons/*.png
 .claude/skills/short-editing/assets/icons/glyph/
 video-agent/.tmp/
+films/*/out/
