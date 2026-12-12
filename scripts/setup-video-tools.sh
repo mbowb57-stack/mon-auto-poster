@@ -13,6 +13,12 @@ if ! command -v blender >/dev/null || ! fc-list | grep -q Montserrat; then
     fonts-montserrat fonts-inter fonts-firacode fonts-dejavu espeak-ng cmake build-essential
 fi
 
+# FFmpeg 7+ (lemo-opuscar l'exige ; Ubuntu fournit la 6.x)
+if ! /usr/local/bin/ffmpeg -version 2>/dev/null | head -1 | grep -qE 'version n?([7-9]|[1-9][0-9])\.'; then
+  T=$(mktemp -d) && curl -fsSL -o "$T/ff.tar.xz" https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz
+  tar xf "$T/ff.tar.xz" -C "$T" && install -m755 "$T"/ffmpeg-*-static/ffmpeg "$T"/ffmpeg-*-static/ffprobe /usr/local/bin/ && rm -rf "$T"
+fi
+
 # Manim et yt-dlp (environnements Python isolés)
 [ -x /opt/manim/bin/manim ] || { python3 -m venv /opt/manim && /opt/manim/bin/pip install -q -U pip setuptools wheel manim; }
 ln -sf /opt/manim/bin/manim /usr/local/bin/manim
@@ -34,4 +40,7 @@ ln -sf /opt/whisper.cpp/build/bin/whisper-cli /usr/local/bin/whisper-cli
 export CHROME_PATH="${CHROME_PATH:-$(ls -d /opt/pw-browsers/chromium-*/chrome-linux64/chrome 2>/dev/null | head -1)}"
 S="$ROOT/.claude/skills/short-editing/engine"
 node "$S/setup.mjs" --check >/dev/null || node "$S/setup.mjs"
+
+# Lemo-Opuscar (99 styles de films en code) : bibliothèque dans ~/lemo-opuscar + paquets
+sh "$ROOT/.claude/skills/lemo-opuscar/scripts/setup.sh" deps voice music
 echo "Outils vidéo prêts."
